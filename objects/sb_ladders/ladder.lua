@@ -19,7 +19,7 @@ function init()
     for k, v in pairs(config.getParameter("paintableParts", {})) do
       local offsetKey = v[1] .. "|" .. v[2]
       paintableParts[offsetKey] = k
-      animator.setPartTag(k, "paint", colorLookup[paintData[offsetKey]])
+      animator.setPartTag(k, "paint", colorLookup[paintData[offsetKey] or 0])
     end
   end
 
