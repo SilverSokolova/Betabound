@@ -1,5 +1,3 @@
-require "/scripts/vec2.lua"
-
 function init()
   pos = entity.position()
   ladderName = object.name()
