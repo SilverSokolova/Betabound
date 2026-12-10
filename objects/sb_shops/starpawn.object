@@ -28,7 +28,7 @@
   "hylotlDescription": "A place to purchase second-hand goods.",
   "novakidDescription": "Lotsa odd bits and bops.",
 
-  "lightColor" : [188, 188, 188],
+  "lightColor": [188, 188, 188],
   "rotationTime": 86400,
   "smashSounds": ["/sfx/melee/kill_robotic1.ogg"],
   "health": 250,
@@ -54,6 +54,9 @@
   "inventoryIcon": "/interface/merchant/merchanticon.png",
   "scripts": ["shop.lua", "starpawn.lua"],
   "speechSoundPool": ["/sfx/humanoid/glitch_chatter_male1.ogg", "/sfx/humanoid/glitch_chatter_male2.ogg", "/sfx/humanoid/glitch_chatter_male3.ogg"],
+
+  "blacklistedItems": {},
+
   "animation": "shop.animation",
   "animationParts": {
     "shop": "starpawn.png",
@@ -63,7 +66,7 @@
   "animationPosition": [0, 0],
   "orientations": [{
       "dualImage": "starpawn.png:0",
-      "lightPosition" : [3, 6],
+      "lightPosition": [3, 6],
       "spaceScan": 0.1,
       "anchors": ["bottom"]
     }

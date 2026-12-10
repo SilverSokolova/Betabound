@@ -31,13 +31,14 @@ function init(); originalInit()
 end
 
 function createItemList(pools)
+  local blacklistedItems = config.getParameter("blacklistedItems", {})
   local poolRounds = config.getParameter("poolRounds", 1)
   local newItems = {}
   for i = 1, poolRounds do
     for j = 1, #pools do
       local draw = root.createTreasure(pools[j], world.threatLevel(), seed * (math.random(5834) * j))
       for k, v in pairs(draw) do
-        if root.itemType(v.name) ~= "currency" then
+        if not (root.itemType(v.name) == "currency" and root.itemConfig(v.name).config.currency == "money") and not blacklistedItems[v.name] then
           local stackedItem = false
           v.count = math.random(v.count)
           for k2, v2 in pairs(newItems) do
@@ -61,13 +62,15 @@ function onInteraction(args)
     interactData = config.getParameter("interactData")
     interactConfigs = interactData.config
     interactData = sb.jsonMerge(root.assetJson(interactConfigs[1]), interactData)
+
     local merchant = root.assetJson(interactConfigs[2])
     merchant.paneLayout.buySellTabs.tabs[1].children.scrollArea.children.itemList.callback = "itemSelected"
     merchant.paneLayout.buySellTabs.tabs[1].children.scrollArea.children.itemList.schema.listTemplate.unavailableoverlay.mouseTransparent = true
     local subtitle = copy(merchant.paneLayout.buySellTabs.tabs[1].children.scrollArea.children.itemList.schema.listTemplate.itemName)
     subtitle.position[2] = subtitle.position[2] / 2
     merchant.paneLayout.buySellTabs.tabs[1].children.scrollArea.children.itemList.schema.listTemplate.sb_itemSubtitle = subtitle
-    interactData.gui = sb.jsonMerge(merchant.paneLayout, interactData.paneLayoutOverride)
+
+    interactData.gui = sb.jsonMerge(merchant.paneLayout, sb.jsonMerge(interactData.gui, interactData.paneLayoutOverride))
     interactData.items = items
 
     merchant = root.assetJson("/merchant.config")
