@@ -146,6 +146,7 @@ function update()
       widget.setButtonEnabled(btnBuy, (listedItems[i].inStock and (player.isAdmin() or money >= listedItems[i].price * (count == 0 and 1 or count))) or false)
     end
   end
+  widget.setText("lblPlayerMoney", tostring(money))
   updatePrice()
 end
 
