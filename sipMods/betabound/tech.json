@@ -83,6 +83,7 @@
 ,{"path":"/tech/starbound/","name":"sb_tech","shortdescription":"Tanky","category":"sb_tech","icon":"tank.png","parameters":{"techModule":"sb_tank"},"rarity":"rare"}
 ,{"path":"/tech/starbound/","name":"sb_tech","shortdescription":"Breakneck Sprint","category":"sb_tech","icon":"breakneck.png","parameters":{"techModule":"sb_breakneck"},"rarity":"rare"}
 ,{"path":"/tech/starbound/","name":"sb_tech","shortdescription":"Scavenger","category":"sb_tech","icon":"extradrops.png","parameters":{"techModule":"sb_extradrops"},"rarity":"rare"}
+,{"path":"/tech/starbound/","name":"sb_tech","shortdescription":"Lava Shield","category":"sb_tech","icon":"lavaimmunity.png","parameters":{"techModule":"sb_lavaimmunity"},"rarity":"legendary"}
 
 //suits: modded
 ,{"path":"/tech/starbound/","name":"sb_tech","shortdescription":"Shield Drone","category":"sb_tech","icon":"shield.png?replace;6ae1ff=ff720e;def8ff=ffc17c","parameters":{"techModule":"sb_sgenergyshield"},"rarity":"legendary"}

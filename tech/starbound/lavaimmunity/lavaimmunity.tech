@@ -1,0 +1,16 @@
+{
+  "name": "sb_lavaimmunity",
+  "type": "head",
+  "icon": "/tech/starbound/lavaimmunity.png",
+  "scripts": [],
+  "sb_effect": "sb_lavaimmunity",
+//"sb_suitImage": "?replace;73daff=fff955;27abff=e80000;117ee4=c90000;1f45d4=a00",
+  "sb_suitImage": "?replace;73daff=ffa766;27abff=ff7e17;117ee4=e80000;1f45d4=a00",
+  "rarity": "Legendary",
+  "tooltipKind": "sb_object",
+  "description": "Provides temporary lava immunity. Recharges when not in lava.",
+  "shortDescription": "Lava Shield",
+
+  "rechargeTime": 15,
+  "depletionTime": 10
+}

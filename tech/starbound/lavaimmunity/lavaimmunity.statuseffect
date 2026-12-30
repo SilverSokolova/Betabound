@@ -1,0 +1,11 @@
+{
+  "name": "sb_lavaimmunity",
+  "effectConfig": {
+    "tech": "sb_lavaimmunity"
+  },
+
+  "scripts": ["lavaimmunity.lua"],
+
+  "label": "Lava Shield",
+  "icon": "/tech/starbound/lavaimmunity.png"
+}
